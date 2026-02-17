@@ -8,10 +8,10 @@ Es enthält die Lehrmaterialien für Unit 1 bis Unit 3, einschließlich HTML-Dat
 Die Inhalte werden über GitHub Pages veröffentlicht.
 
 ## Inhalt
-- **Unit 1:** Selbstvorstellung 
-- **Unit 2:** Familie  
-- **Unit 3:** Lieblingsessen
----
+- **Unit 1:** Selbstvorstellung（じこしょうかい/Jiko shoukai） 
+- **Unit 2:** Familie （かぞく/Kazoku）
+- **Unit 3:** Lieblingsessen（すきなたべもの/Sukina tabemono）
+
 ## Hinweise zur Nutzung
 
 - Öffnen Sie die HTML-Dateien direkt über GitHub Pages oder laden Sie sie herunter.  
